@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Planner | Luxury & Elegant Event Planning</title>
+  <link rel="stylesheet" href="/style.css">
+  <!-- FontAwesome vector icons for the user profile header alignment -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- start navbar code here -->
+  <div class="header-nav" id="main-nav">
+    <div class="nav-container">
+      <a href="/index.html" class="logo" id="logo-brand">
+        <span class="logo-icon">❀</span>Everlasting<span>Elegance</span>
+      </a>
+      
+      <!-- input button for toggle menu do not touch -->
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon-btn" id="menu-toggle-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-menu" id="nav-list">
+        <li><a href="/index.html" class="nav-link active" id="nav-item-home">Home</a></li>
+        <li><a href="/about.html" class="nav-link" id="nav-item-about">About Us</a></li>
+        <li><a href="/contact.html" class="nav-link" id="nav-item-contact">Contact Us</a></li>
+      </ul>
+
+      <!-- Added Consistent Right-Aligned Profile Icon -->
+      <button class="profile-nav-icon" id="profileIcon" title="Account / Register">
+        <i class="fa-solid fa-circle-user"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- big image banner or hero section -->
+  <div class="hero-section" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1800" alt="Exquisite Wedding Reception Setup">
+    </div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <span class="hero-tagline animate-fade-in">Bespoke Wedding Planners</span>
+      <h1 class="hero-title animate-fade-in" id="hero-headline">Crafting Your Dream Celebration</h1>
+      <p class="hero-desc animate-fade-in" id="hero-subheading">Designing cohesive, timeless, and completely unforgettable luxury celebrations tailor-made for your elegant love story.</p>
+      <div class="hero-btn-group animate-fade-in">
+        <a href="#booking-section" class="btn btn-primary" id="btn-hero-book">Book Now</a>
+        <a href="#packages-section" class="btn btn-secondary" id="btn-hero-packages">View Packages</a>
+      </div>
+    </div>
+
+    <!-- badge boxes moving with css -->
+    <div class="floating-card-1" id="float-ornament-1">
+      <span class="float-accent">✦ 100%</span>
+      <span class="float-text">Bespoke Styling</span>
+    </div>
+    <div class="floating-card-2" id="float-ornament-2">
+      <span class="float-accent">❀ Award Winning</span>
+      <span class="float-text">Coordination</span>
+    </div>
+  </div>
+
+  <!-- our services area start -->
+  <div class="section-padding bg-cream-sec" id="services-section">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Our Expertise</span>
+        <h2 class="section-title" id="services-section-title">Bespoke Wedding Services</h2>
+        <p>From micro-consultancy to full comprehensive planning, we ensure every detail of your special day shines with flawless grace and elegance.</p>
+      </div>
+
+      <div class="services-grid" id="services-list">
+        <!-- Service number 1 -->
+        <div class="service-card" id="service-card-1">
+          <div class="service-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=600" alt="Wedding planning table setup">
+          </div>
+          <div class="service-info">
+            <h3 class="service-card-title">Full Wedding Planning</h3>
+            <p class="service-card-desc">Complete stress-free conceptual design, coordinate supplier meetings, venue management, timeline blueprinting, and complete hands-on execution.</p>
+            <span class="service-accent">Bespoke Design</span>
+          </div>
+        </div>
+
+        <!-- Service number 2 -->
+        <div class="service-card" id="service-card-2">
+          <div class="service-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&q=80&w=600" alt="Elegant floral arch decoration">
+          </div>
+          <div class="service-info">
+            <h3 class="service-card-title">Venue Decoration</h3>
+            <p class="service-card-desc">Breathtaking floral art, luxury tablescapes, custom ambient lighting concepts, backdrops, and sensory architecture tailored specifically to you.</p>
+            <span class="service-accent">Floral & Styling</span>
+          </div>
+        </div>
+
+        <!-- Service number 3 -->
+        <div class="service-card" id="service-card-3">
+          <div class="service-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&q=80&w=600" alt="Couple photography session">
+          </div>
+          <div class="service-info">
+            <h3 class="service-card-title">Aesthetic Photography</h3>
+            <p class="service-card-desc">Highly curated professional photography teams capturing romantic light, candids, cinematic framing, and publishing-grade physical catalogs.</p>
+            <span class="service-accent">Timeless Portraits</span>
+          </div>
+        </div>
+
+        <!-- Service number 4 -->
+        <div class="service-card" id="service-card-4">
+          <div class="service-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1684868682581-4cac3af5b8d4?q=80&w=600" alt="Bride makeup session">
+          </div>
+          <div class="service-info">
+            <h3 class="service-card-title">Bridal Makeup</h3>
+            <p class="service-card-desc">Luxury skincare, high-definition camera-ready makeup artistry, elegant hair design, and private preview sessions for the entire wedding party.</p>
+            <span class="service-accent">Flawless Radiance</span>
+          </div>
+        </div>
+
+        <!-- Service number 5 -->
+        <div class="service-card" id="service-card-5">
+          <div class="service-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=600" alt="Premium catering platters">
+          </div>
+          <div class="service-info">
+            <h3 class="service-card-title">Luxury Catering</h3>
+            <p class="service-card-desc">Artfully designed multi-course gourmet banquets, customized signature mixology bars, dietary excellence, and silver-dome synchronized serving.</p>
+            <span class="service-accent">Fine Dining</span>
+          </div>
+        </div>
+
+        <!-- Service number 6 -->
+        <div class="service-card" id="service-card-6">
+          <div class="service-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&q=80&w=600" alt="Wedding live band entertainment">
+          </div>
+          <div class="service-info">
+            <h3 class="service-card-title">Bespoke Entertainment</h3>
+            <p class="service-card-desc">Elegantly choreographed classical string quartets, live jazz ensembles, high-tier modern wedding bands, and custom sound design choreography.</p>
+            <span class="service-accent">Curated Soundscapes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- rates and packages info -->
+  <div class="section-padding" id="packages-section">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Our Curations</span>
+        <h2 class="section-title" id="packages-title">Signature Experience Packages</h2>
+        <p>Choose from our premium menu of meticulously styled levels of involvement, designed to cater beautifully to your exact needs.</p>
+      </div>
+
+      <div class="packages-grid" id="packages-list">
+        <!-- price card 1 -->
+        <div class="package-card" id="package-card-basic">
+          <div>
+            <h3 class="package-name">Essential Harmony</h3>
+            <p class="package-price">$3,500<span>/ Day-Of</span></p>
+            <ul class="package-features">
+              <li>Comprehensive Day-Of Coordination</li>
+              <li>Detailed master timeline formulation</li>
+              <li>3 Preparation consultations (final month)</li>
+              <li>Rehearsal direction & guest placement</li>
+              <li>On-site coordinator (up to 8 hours)</li>
+              <li>Post-event supplier hand-offs</li>
+            </ul>
+          </div>
+          <a href="#booking-section" class="btn btn-secondary" id="btn-basic-select">Inquire Package</a>
+        </div>
+
+        <!-- price card 2 -->
+        <div class="package-card popular" id="package-card-premium">
+          <div>
+            <h3 class="package-name">Curated Elegance</h3>
+            <p class="package-price">$7,500<span>/ Partial Planning</span></p>
+            <ul class="package-features">
+              <li>Partial design blueprinting & styling</li>
+              <li>Meticulous supplier shortlisting & tracking</li>
+              <li>Bi-monthly full design workshops</li>
+              <li>Complete Day-Of coordination & setup tracking</li>
+              <li>Comprehensive logistics & vendor liaison</li>
+              <li>On-site coordinator team (up to 12 hours)</li>
+              <li>Custom wedding budget layout tracker</li>
+            </ul>
+          </div>
+          <a href="#booking-section" class="btn btn-primary" id="btn-premium-select">Inquire Package</a>
+        </div>
+
+        <!-- price card 3 -->
+        <div class="package-card" id="package-card-luxury">
+          <div>
+            <h3 class="package-name">Eternal Luxury</h3>
+            <p class="package-price">$12,000+<span>/ Full Directing</span></p>
+            <ul class="package-features">
+              <li>Total end-to-end wedding concept & execution</li>
+              <li>Unlimited coordination sessions & styling panels</li>
+              <li>Exclusive vendor negotiation & bespoke hire items</li>
+              <li>Full guest hospitality and travel logistics managing</li>
+              <li>Full rehearsal party & day-after brunch planning</li>
+              <li>Two senior coordinators on site (unlimited hours)</li>
+              <li>Complete floral art concepts & table rehearsals</li>
+            </ul>
+          </div>
+          <a href="#booking-section" class="btn btn-secondary" id="btn-luxury-select">Inquire Package</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- nice photos gallery start -->
+  <div class="section-padding bg-pink-sec" id="gallery-section">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Exquisite Moments</span>
+        <h2 class="section-title" id="gallery-title">Our Romantic Gallery</h2>
+        <p>A handpicked portfolio representing the elegant styling, grand rooms, and deeply candid memories we have been trusted to shape.</p>
+      </div>
+
+      <div class="gallery-grid" id="gallery-list">
+        <!-- photo 1 -->
+        <div class="gallery-item" id="gallery-item-1">
+          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&q=60&w=600" alt="Interchanged elegant rings">
+          <div class="gallery-overlay">
+            <h4>Book your luxury event now</h4>
+            <p>Venue detail</p>
+          </div>
+        </div>
+
+        <!-- photo 2 -->
+        <div class="gallery-item" id="gallery-item-2">
+          <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&q=80&w=600" alt="Interchanged elegant rings">
+          <div class="gallery-overlay">
+            <h4>Bespoke Details</h4>
+            <p>Artistic Ring Exchange Capture</p>
+          </div>
+        </div>
+
+        <!-- photo 3 -->
+        <div class="gallery-item" id="gallery-item-3">
+          <img src="https://images.unsplash.com/photo-1518104593124-ac2e82a5eb9d?auto=format&fit=crop&q=80&w=600" alt="Twilight banquet table">
+          <div class="gallery-overlay">
+            <h4>Elena & Nicolas</h4>
+            <p>Romantic Twilight Alfresco</p>
+          </div>
+        </div>
+
+        <!-- photo 4 -->
+        <div class="gallery-item" id="gallery-item-4">
+          <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&q=80&w=600" alt="Pristine white wedding lace details">
+          <div class="gallery-overlay">
+            <h4>Lace & Voile</h4>
+            <p>Elegant Dress Prep Captures</p>
+          </div>
+        </div>
+
+        <!-- photo 5 -->
+        <div class="gallery-item" id="gallery-item-5">
+          <img src="https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?auto=format&fit=crop&q=60&w=600" alt="Gourmet wedding pastry cake">
+          <div class="gallery-overlay">
+            <h4>The Royal Baker</h4>
+            <p>Four-Tier Lavender Pearl Art</p>
+          </div>
+        </div>
+
+        <!-- photo 6 -->
+        <div class="gallery-item" id="gallery-item-6">
+          <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&q=80&w=600" alt="Rose petal flower toss">
+          <div class="gallery-overlay">
+            <h4>Charlotte & James</h4>
+            <p>Grand Rose Petal Departure</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- feature points section -->
+  <div class="section-padding" id="why-choose-us">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Our Distinctions</span>
+        <h2 class="section-title" id="why-title">Why Trust Us With Your Day</h2>
+        <p>Combining aesthetic mastery, logistical ironclad frameworks, and emotional reassurance to produce flawless milestones.</p>
+      </div>
+
+      <div class="why-grid" id="why-benefits-list">
+        <!-- feature item 1 -->
+        <div class="why-card" id="why-benefit-1">
+          <span class="why-icon">⚜</span>
+          <h3 class="why-title">Professional Team</h3>
+          <p class="why-desc">Chartered elite event directors specialized in structural operations, high-class hospitality design, and instant problem-solving mechanics.</p>
+        </div>
+
+        <!-- feature item 2 -->
+        <div class="why-card" id="why-benefit-2">
+          <span class="why-icon">❀</span>
+          <h3 class="why-title">Highly Elegant Pricing</h3>
+          <p class="why-desc">Transparent billing without markups, hidden kickbacks, or percent commissions. We protect your budget with absolute fidelity.</p>
+        </div>
+
+        <!-- feature item 3 -->
+        <div class="why-card" id="why-benefit-3">
+          <span class="why-icon">✦</span>
+          <h3 class="why-title">Luxury Decoration</h3>
+          <p class="why-desc">Breathtaking proprietary styling catalogues, exclusive linen connections, and direct access to boutique international growers.</p>
+        </div>
+
+        <!-- feature item 4 -->
+        <div class="why-card" id="why-benefit-4">
+          <span class="why-icon">❤</span>
+          <h3 class="why-title">Perfect Management</h3>
+          <p class="why-desc">Flawlessly mapped cloud schedules, minute-by-minute vendor checkpoints, allowing you to bask purely in your joy stress-free.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- contact and form registration -->
+  <div class="section-padding bg-cream-sec" id="booking-section">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Reserve Your Date</span>
+        <h2 class="section-title" id="booking-title">Begin Your Journey With Us</h2>
+        <p>Let us begin sculpting your celebration. Fill out our detailed brief below, and one of our Senior Directors will connect with you within 24 hours.</p>
+      </div>
+
+      <div class="form-container" id="booking-outer-container">
+        <form action="#" method="POST" id="booking-form" class="booking-form-grid">
+          
+          <div class="form-group" id="group-fullname">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" class="form-control" placeholder="E.g., Margaret Sterling" required autocomplete="name">
+          </div>
+
+          <div class="form-group" id="group-email">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="E.g., margaret@luxurymail.com" required autocomplete="email">
+          </div>
+
+          <div class="form-group" id="group-phone">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="form-control" placeholder="E.g., +1 (555) 019-2834" required autocomplete="tel">
+          </div>
+
+          <div class="form-group" id="group-date">
+            <label for="weddingDate">Wedding Date</label>
+            <input type="date" id="weddingDate" name="weddingDate" class="form-control" required>
+          </div>
+
+          <div class="form-group" id="group-guests">
+            <label for="guests">Number of Guests</label>
+            <input type="number" id="guests" name="guests" class="form-control" placeholder="E.g., 150" min="10" max="2000" required>
+          </div>
+
+          <div class="form-group" id="group-package">
+            <label for="package">Select Package</label>
+            <select id="package" name="package" class="form-control" required>
+              <option value="" disabled selected>Choose a curation...</option>
+              <option value="harmony">Essential Harmony ($3,500)</option>
+              <option value="elegance">Curated Elegance ($7,500)</option>
+              <option value="luxury">Eternal Luxury ($12,000+)</option>
+              <option value="bespoke">Completely Bespoke Plan</option>
+            </select>
+          </div>
+
+          <div class="form-group form-full-width" id="group-eventtype">
+            <label for="eventType">Event Type / Bridal Style</label>
+            <select id="eventType" name="eventType" class="form-control" required>
+              <option value="" disabled selected>Select event style...</option>
+              <option value="classic">Timeless Cathedral Traditional</option>
+              <option value="villa">Luxury Villa Alfresco Celebration</option>
+              <option value="beach">Romantic Coastline Beach Experience</option>
+              <option value="modern">Minimalist Urban Chic Loft</option>
+              <option value="micro">Curated Micro Wedding / Elopement</option>
+            </select>
+          </div>
+
+          <div class="form-group form-full-width" id="group-requirements">
+            <label for="requirements">Special Requirements & Visions</label>
+            <textarea id="requirements" name="requirements" class="form-control" placeholder="Tell us about your love story, architectural inspirations, or any unique, specific requests..." required></textarea>
+          </div>
+
+          <div class="form-group form-full-width text-center form-submit-wrapper" id="group-submit">
+            <button type="submit" class="btn btn-primary" id="btn-submit-booking">Send Proposal Brief</button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- what people say review area -->
+  <div class="section-padding" id="testimonials">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Endearing Praise</span>
+        <h2 class="section-title" id="testimonials-main-title">Stories of Everlasting Love</h2>
+        <p>There is no greater seal of perfection than the heartfelt words and warm tears of our wonderful couples.</p>
+      </div>
+
+      <div class="testimonials-grid" id="testimonials-list">
+        <!-- Review 1 -->
+        <div class="testimonial-card" id="testimonial-card-1">
+          <p class="testimonial-quote">"Everlasting Elegance was the single greatest asset of our entire Lake Como wedding. They handled a heavy summer rain transition in under twenty minutes without any guest noticing. Absolutely pristine work!"</p>
+          <div class="testimonial-meta">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1620510625142-b45cbb784397?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Isabella & Julian Wedding">
+            </div>
+            <div class="testimonial-name-role">
+              <h5>Isabella & Julian</h5>
+              <p>Como, Italy</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card" id="testimonial-card-2">
+          <p class="testimonial-quote">"The floral installations left our guests completely speechless. Our coordinator was structured like a general, yet warm like a sister. I don't know how we could have done this without them."</p>
+          <div class="testimonial-meta">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=2864&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Beatrice & David Wedding">
+            </div>
+            <div class="testimonial-name-role">
+              <h5>Beatrice & David</h5>
+              <p>New York, USA</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card" id="testimonial-card-3">
+          <p class="testimonial-quote">"Every dollar spent was backed by absolute transparency, flawless design workshops, and unmatched calm. They treated our elopement with same prestige of a grand palace gala."</p>
+          <div class="testimonial-meta">
+            <div class="testimonial-avatar">
+              <img src="https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Sofia & Marcus Wedding">
+            </div>
+            <div class="testimonial-name-role">
+              <h5>Sofia & Marcus</h5>
+              <p>Santorini, Greece</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- bottom footer page area start -->
+  <div class="footer-section" id="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        
+        <!-- About column -->
+        <div class="footer-col" id="footer-col-about">
+          <a href="/index.html" class="logo" style="margin-bottom: 1.25rem; display: block;">
+            <span class="logo-icon">❀</span>Everlasting<span>Elegance</span>
+          </a>
+          <p class="footer-about-text">Elite luxury wedding styling and planning. We translate deep emotional stories into classical masterpieces representing you, your family, and your timeline beautifully.</p>
+          <div class="social-links" id="footer-socials">
+            <a href="#" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/2175/2175193.png" alt="Facebook"></a>
+            <a href="#" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384015.png" alt="Instagram"></a>
+            <a href="#" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/3116/3116491.png" alt="Pinterest"></a>
+            <a href="#" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/3669/3669688.png " alt="YouTube"></a>
+          </div>
+        </div>
+
+        <!-- Links column -->
+        <div class="footer-col" id="footer-col-links">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/contact.html">Contact Us</a></li>
+            <li><a href="#packages-section">Curation Packages</a></li>
+            <li><a href="#booking-section">Schedule Call</a></li>
+          </ul>
+        </div>
+
+        <!-- Services column -->
+        <div class="footer-col" id="footer-col-services">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services-section">Full Directorship</a></li>
+            <li><a href="#services-section">Luxe Decoration</a></li>
+            <li><a href="#services-section">Lighting & Design</a></li>
+            <li><a href="#services-section">Bridal Styling</a></li>
+            <li><a href="#services-section">Gourmet Banqueting</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact details column -->
+        <div class="footer-col" id="footer-col-contact">
+          <h4>Private Office</h4>
+          <ul class="footer-contact">
+            <li><span>❀</span> 450 Fifth Avenue, Suite 1002, New York, NY</li>
+            <li><span>☎</span> +1 (555) 123-4567</li>
+            <li><span>✉</span> concierge@everlastingwed.com</li>
+            <li><span>✦</span> Mon - Sat: 9:00 AM - 7:00 PM</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text" id="footer-copyright">&copy; 2026 Everlasting Elegance Wedding Planners. All Rights Reserved.</p>
+        <div class="footer-bottom-links" id="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Royal Consultation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- AUTH MODAL SYSTEM LAYER -->
+  <div class="auth-overlay" id="authOverlay">
+    <div class="auth-container">
+      <button class="auth-close-btn" id="closeAuthBtn">&times;</button>
+
+      <!-- REGISTER CARD -->
+      <div class="auth-card active" id="registerCard">
+        <h2>Create Account</h2>
+        <p class="auth-subtitle">Join Everlasting Elegance to access your private planner.</p>
+        <div class="auth-input-group"><input type="text" placeholder="Full Name" required></div>
+        <div class="auth-input-group"><input type="email" placeholder="Email Address" required></div>
+        <div class="auth-input-group"><input type="password" placeholder="Password" required></div>
+        <div class="auth-options"><a href="#" class="auth-link" id="switchToForgot">Forgot Password?</a></div>
+        <button type="button" class="btn-auth-submit">Register</button>
+      </div>
+
+      <!-- FORGOT PASSWORD CARD -->
+      <div class="auth-card" id="forgotCard">
+        <h2>Reset Password</h2>
+        <p class="auth-subtitle">Enter your registered email below to receive your recovery secure link.</p>
+        <div class="auth-input-group"><input type="email" placeholder="Your Registered Email" required></div>
+        <button type="button" class="btn-auth-submit">Send Reset Link</button>
+        <div class="auth-footer-back"><a href="#" class="auth-link" id="switchToRegister"><i class="fa-solid fa-arrow-left"></i> Back to Register</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE SWITCHING LOGIC -->
+  <script>
+    const profileIcon = document.getElementById('profileIcon');
+    const authOverlay = document.getElementById('authOverlay');
+    const closeAuthBtn = document.getElementById('closeAuthBtn');
+    const registerCard = document.getElementById('registerCard');
+    const forgotCard = document.getElementById('forgotCard');
+    const switchToForgot = document.getElementById('switchToForgot');
+    const switchToRegister = document.getElementById('switchToRegister');
+
+    profileIcon.addEventListener('click', () => {
+      authOverlay.classList.add('active');
+      registerCard.classList.add('active');
+      forgotCard.classList.remove('active');
+    });
+
+    closeAuthBtn.addEventListener('click', () => {
+      authOverlay.classList.remove('active');
+    });
+
+    authOverlay.addEventListener('click', (e) => {
+      if (e.target === authOverlay) authOverlay.classList.remove('active');
+    });
+
+    switchToForgot.addEventListener('click', (e) => {
+      e.preventDefault();
+      registerCard.classList.remove('active');
+      forgotCard.classList.add('active');
+    });
+
+    switchToRegister.addEventListener('click', (e) => {
+      e.preventDefault();
+      forgotCard.classList.remove('active');
+      registerCard.classList.add('active');
+    });
+  </script>
+
+</body>
+</html>
